@@ -1,0 +1,22 @@
+{
+  "name": "krishisetu",
+  "version": "1.0.0",
+  "description": "KrishiSetu - Connecting Farmers to Better Markets with Authentic Data",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev:server": "npm run dev --workspace=server",
+    "dev:client": "npm run dev --workspace=client",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "build": "npm run build --workspace=server && npm run build --workspace=client",
+    "test": "vitest run",
+    "reset-db": "npm run reset-db --workspace=server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "vitest": "^3.0.7"
+  }
+}
