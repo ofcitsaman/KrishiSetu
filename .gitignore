@@ -49,3 +49,6 @@ __pycache__/
 Thumbs.db
 .vscode/
 .idea/
+
+# Local patch archives
+*Test_Fix_Patch*.zip
